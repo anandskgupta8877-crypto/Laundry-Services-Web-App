@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Laundry Service</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+
+</head>
+
+
+<body>
+
+
+
+
+
+<body>
+    <header class="header">
+        <div class="conatiner">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1> Logo</h1>
+                    
+
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#"> Home </a></li>
+                    <li><a href="#"> Service </a></li>
+                    <li><a href="#"> About Us</a></li>
+                    <li><a href="#"> Contact Us </a></li>
+                   
+                    <div class="user " id="user">
+                     <h3> UserName</h3>
+                    </div>
+                </ul>
+            </nav>
+        </div>
+
+        
+    </header>
+    
+    
+
+     
+
+
+    
+  
+
+    <div class="about-content">
+        <div class="about-text">
+            <h3>Revitalize Your <br>
+                Cloth with Expert <br>
+                <div class="col" id="col">
+                   <h3> Laundry Services! </h3>
+                </div>
+                
+            </h3>
+            
+               
+            
+            <p>From premium cleaning to swift wash and Fold,</p>
+            <p>we and convenince Schedule picku andrediscover the freshess of your cloths today</p>
+        </div>
+
+
+        
+        <div class="about-image img">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.OjsdYVCbn2VcSWxr7OK_lQHaGT?pid=Api&h=220&P=0" alt="food image">
+    
+        </div>
+
+
+        
+
+
+        <div class="hero-buttons">
+            <a href="#booking" class="btn  btn-primary"> Book a service today!</a>
+        </div>   
+    </div>
+
+    <nav class="our-section">
+        <div class="our">
+            <h2>Our Achievements</h2>
+        </div>
+            <nav class="number-section">
+                <div class="number">
+                    <h2 class="ls"> 50+</h2>
+                    <p>Laundry Services</p>
+                </div>
+        
+                <div class="hc">
+                    <h2>240+</h2>
+                    <p>happy customers</p>
+                </div>
+        
+                <div class="ex">
+                    <h2> 2+ Yrs</h2>
+                    <p>Expriences</p>
+                </div>
+            </nav>
+
+    </nav>
+
+    
+    
+
+                
+    <section class="booking" id="booking">
+                   
+                   
+        <div class="left">
+                   
+                   
+            <h2> Booking Services </h3>
+            <p>Click On The Add To Cart Button To Add The Services To Your Cart </p><hr>
+                   
+                   
+            <div class="card">
+                <h3>Dry Cleaning : ₹200.00</h3>
+                <button class="add" onclick="add('Dry Cleaning',200)">
+                   Add Items
+                </button>
+                   
+                <button class="remove" onclick="remove('Dry Cleaning',200)">
+                   Remove Now
+                </button>
+            </div>
+                   
+                   
+            <div class="card">
+                <h3>Wash & Fold : ₹100.00</h3>
+                   
+                <button class="add" onclick="add('Wash & Fold',150)">
+                   Add Items
+                </button>
+                   
+                <button class="remove" onclick="remove('Wash & Fold',150)">
+                   Remove Now
+                </button>
+                   
+            </div>
+                   
+                   
+            <div class="card">
+                <h3>Ironing : ₹30.00</h3>
+                   
+                <button class="add" onclick="add('Ironing',100)">
+                   Add Items
+                </button>
+                   
+                <button class="remove" onclick="remove('Ironing',100)">
+                   Remove Now
+                </button>
+                   
+            </div>
+
+
+            <div class="card">
+                <h3>Stain Removal : ₹500.00</h3>
+                   
+                <button class="add" onclick="add('Ironing',100)">
+                   Add Items
+                </button>
+                   
+                <button class="remove" onclick="remove('Ironing',100)">
+                   Remove Now
+                </button>
+                   
+            </div>
+
+
+            <div class="card">
+                <h3>Leather & Suede Cleaning : ₹999.00</h3>
+                   
+                <button class="add" onclick="add('Ironing',100)">
+                   Add Items
+                </button>
+                   
+                <button class="remove" onclick="remove('Ironing',100)">
+                   Remove Now
+                </button>
+                   
+            </div>
+                
+                
+            <p>
+                Add items to the cart to continue booking.
+            </p>
+                
+                
+        </div>
+                
+                
+                
+                
+        <div class="right">
+                
+                
+            <div class="cart">
+                
+                <h2>Added Items</h2>
+                
+                <ul id="cart">
+                   <li>No items added</li>
+                </ul>
+                
+                <h3>
+                    Total ₹<span id="total">0</span>
+                </h3>
+                
+            </div>
+                
+                
+                
+            <div class="form">
+                
+                <h2>Book Now</h2>
+                
+                
+                    <form id="bookForm">
+                     
+                        <input id="name" placeholder="Full Name" required>
+                        
+                        <input id="email" placeholder="Email" required>
+                        
+                        <input id="phone" placeholder="Phone Number" required>
+                     
+                     
+                        <button class="book-btn">
+                          Book Now
+                        </button>
+                     
+                    </form>
+                
+                
+                    <p class="success" id="msg">
+
+                    </p>
+                
+                
+            </div>
+                
+                
+        </div>
+                
+    </section>
+
+
+
+
+
+                
+                
+    <section class="quality">
+                
+        <h2>Why Choose Us?</h2>
+                
+                
+        <div class="quality-container">
+                
+                
+            <div class="quality-card">
+                <h1>🗳️</h1>
+                <h3>Premium Services</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, suscipit aut aliquid saepe cum recusandae.</p>
+            </div>
+                
+                
+            <div class="quality-card">
+                <h3>👤</h3>
+                <h3>Quick Support</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat quisquam assumenda obcaecati corporis ipsam ipsum?</p>
+            </div>
+                
+                
+            <div class="quality-card">
+                <h1>🚚</h1>
+                <h3>Timely Delivery</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ducimus reiciendis unde blanditiis dicta maxime veniam exercitationem, labore incidunt. Quam laborum sapiente ex fugiat cum molestiae ea doloribus a inventore corporis!</p>
+            </div>
+                
+                
+            <div class="quality-card">
+                <h1>🤝</h1>
+                <h3>Affordable Prices</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Iusto minus quis nisi a eaque atque! Dicta voluptatibus quisquam nostrum alias.</p>
+            </div>
+                
+                
+        </div>
+                
+    </section>
+
+
+
+
+
+
+
+
+    <section class="newsletter">
+        
+        <h2>Subscribe To Our Newsletter</h2>
+        
+        
+        <form id="news">
+        
+            <input placeholder="Full Name">
+            
+            <input placeholder="Email">
+        
+        
+            <button class="news-btn">
+                Subscribe
+            </button>
+        
+        </form>
+        
+        
+        <p id="sub"></p>
+        
+    </section>
+
+
+
+
+
+
+
+
+    <footer>
+    
+        
+        <div>
+            <h3>Logo</h3>
+            
+            <h3> About Us</h3>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Soluta, quo quaerat ratione necessitatibus animi voluptatum?</p>
+        </div>
+           
+           
+            
+           
+        <div>
+           <h3>Important Links</h3>
+           <ul>
+           <li><a href="#">About Us</a></li>
+           <li><a href="#">Contact US</a></li>
+           <li><a href="#">Privicy Policy</a></li>
+           <li><a href="#">Refend Policy</a></li>
+           <li><a href="#">Terms of Service</a></li>
+           </ul>
+        </div>
+           
+           
+        <div>
+           <h3>Contact</h3>
+           <p>Email: info@test.com</p>
+           <p>Phone: 9876543210</p>
+        </div>
+           
+           
+        <div>
+            <h3>Follow</h3>
+           
+            <div class="social">
+           
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-youtube"></i>
+                
+           
+            </div>
+           
+        </div>
+       
+    
+    
+    </footer>
+    
+    
+        
+
+
+    <script src="script.js"></script>
+
+
+
+</body>
+</html>
